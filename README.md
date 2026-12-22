@@ -1,0 +1,1 @@
+I [prove](Blackwell_Games.pdf) that every Blackwell game with finitely many players, finite action sets, and bounded Borel payoffs admits a Nash ε-equilibrium in independent behavior strategies for every ε > 0.
